@@ -59,4 +59,4 @@ Desenvolvedor Backend especializado em **C# .NET Core/.NET Framework**, **APIs R
 
 - **LinkedIn:** /in/leandrosancosta
 - **Email:** leandrosancosta@gmail.com
-- **WhatsApp:** (11) [seu número]
+- **WhatsApp:** (11) 97586-0209
